@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "56205837623",
+    "project_id": "railway-tracking-app-7eed7",
+    "storage_bucket": "railway-tracking-app-7eed7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:56205837623:android:83a81b250f81648649c6b2",
+        "android_client_info": {
+          "package_name": "com.example.railway_tracking_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMjIdyeMek_6bLJnZI3rSWu_kKXly74PA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

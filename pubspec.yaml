@@ -1,0 +1,52 @@
+name: railway_tracking_app
+description: A Flutter-based Railway Tracking App with Firebase integration.
+publish_to: 'none' # Remove this line if you plan to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- Firebase Core Packages ---
+  firebase_core: ^3.5.0
+  firebase_auth: ^5.3.0
+  cloud_firestore: ^5.4.0
+
+  # --- UI & Utility Packages ---
+  google_fonts: ^6.2.1
+  flutter_spinkit: ^5.2.0
+  connectivity_plus: ^6.0.3   # To handle offline mode checks
+  provider: ^6.1.2
+  intl: ^0.19.0
+
+  # --- Icons ---
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+
+# --- App Icon Configuration (Optional) ---
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/train_icon.png"
